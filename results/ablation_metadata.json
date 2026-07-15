@@ -1,0 +1,7 @@
+{
+  "timestamp": "2026-07-15T03:30:57.690439+00:00",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 2070",
+  "prefix_len": 512,
+  "eval_tail": 64
+}

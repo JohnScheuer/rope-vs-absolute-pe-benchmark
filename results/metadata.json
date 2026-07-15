@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-07-15T03:26:28.339628+00:00",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 2070",
+  "models": [
+    "gpt2-medium",
+    "Qwen/Qwen2-0.5B"
+  ]
+}
